@@ -76,7 +76,9 @@ Nalam and Avélin are portfolio simulations, not production healthcare or commer
 
 [![Contribution streak](https://streak-stats.demolab.com?user=madhan-200&theme=tokyonight&hide_border=true)](https://github.com/madhan-200)
 
-[![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=madhan-200&theme=tokyo-night&hide_border=true)](https://github.com/madhan-200)
+[![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=madhan-200&bg_color=1a1b27&color=70a5fd&line=38bdae&point=ffffff&area=true&hide_border=true)](https://github.com/madhan-200)
+
+[View contribution history directly on GitHub](https://github.com/madhan-200#contribution-graph)
 
 </div>
 
