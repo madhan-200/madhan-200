@@ -1,59 +1,34 @@
-👋 Hi, I'm Madhankumar S!
+# Hi, I'm Madhankumar S
 
-🚀 Aspiring AI Full-Stack Developer | AI Enthusiast | AI Workflow Builder 
+**AI & Automation Developer | Applied AI | AI Agents | Full-Stack Development**
 
-👀 About Me
+I build AI-powered applications and intelligent workflows for real-world problems, with an emphasis on reliable engineering, testing and clear documentation.
 
-Passionate about AI Full-Stack Developer,AI and CI/CD Automation.
+## Featured projects
 
-Hands-on with No Code Platform and Agent Flow Building , Jenkins, Docker and basic QA Automation (Playwright).
+| Project | What it demonstrates | Demo |
+| --- | --- | --- |
+| [MineLawHub](https://github.com/madhan-200/MineLawHub---Without-Open-Source) | Custom PyTorch Transformers, hybrid retrieval and FastAPI for mining law research | [Source](https://github.com/madhan-200/MineLawHub---Without-Open-Source) |
+| [Nalam](https://github.com/madhan-200/Astra) | Bilingual symptom classification and simulated rural telemedicine workflows | [Live demo](https://nalam-kiosk.vercel.app/) |
+| [Avélin](https://github.com/madhan-200/Customer-Support-Chatbot-Demo) | Conversational shopping, contextual filtering, simulated checkout and lead capture | [Live demo](https://avelin-ai-shopping-assistant.vercel.app) |
+| [MemoraAI](https://github.com/madhan-200/MemoraAI) | AI chatbot with long-term memory and web search | [Source](https://github.com/madhan-200/MemoraAI) |
 
-Experienced in designing AI-powered Agents within the Vanij Playground, connecting real DevOps and automation flows.
+Nalam and Avélin are portfolio simulations, not production healthcare or commerce services.
 
-Strong focus on building reliable, modular, and well-documented workflows.
+## Technical toolkit
 
-🌱 Currently Learning
+- **AI & ML:** PyTorch, Transformers, NLP, semantic search, AI agents
+- **Automation:** n8n, Activepieces, Apify, REST APIs, webhooks
+- **Backend:** Python, FastAPI, Node.js, PostgreSQL, Redis
+- **Frontend:** React, JavaScript, TypeScript, HTML, CSS
+- **DevOps & testing:** Git, Docker, Jenkins, Playwright, Vercel
 
-Frontend Development with HTML, CSS, JavaScript, and Bootstrap.
+## Experience and interests
 
-Exploring DevOps practices — from Jenkins pipelines to Docker containerization.
+- Developed 21+ AI agent workflows on the Vanij platform, including multi-step automation and QA workflows.
+- Interested in human-in-the-loop automation, applied machine learning, backend engineering and AI product development.
+- Focused on improving system reliability, evaluation and maintainability.
 
-Building agentic automation systems (like Planner–Generator–Healer and Medical Expert Systems).
+## Connect
 
-Understanding CI/CD optimization and real-time workflow orchestration.
-
-💼 Work Ethic
-
-“I believe automation, clarity, and consistency are key to professional growth.”
-
-I ensure every project I take is executed with accuracy, tested thoroughly, and aligned with real-world DevOps standards.
-
-💡 Key Highlights
-
-Developed 21+ AI Agents (Vanij Platform) integrating multi-step flows for automation, diagnosis, and optimization.
-
-Designed test case pipelines with Playwright Agents for continuous quality assurance.
-
-Built rule-based expert systems to assist doctors in medical diagnosis (21st Agent).
-
-Experienced in string replacement engines, parser components, and custom workflow automation.
-
-💞️ Let’s Collaborate!
-
-I’m open to projects involving:
-
-🌐 Web Development (Frontend + Basic Backend)
-
-⚙️ DevOps Automation & QA Tools
-
-🧠 AI Workflow & Agent Design
-
-📫 Reach Me At
-
-GitHub → madhan-200
-
-Email → madhankumars8012@gmail.com
- | rockmadhankumar@gmail.com
-
-LinkedIn → linkedin.com/in/madhankumar8012
- | linkedin.com/in/madhankumar-s16112003
+[LinkedIn](https://www.linkedin.com/in/madhankumar-s16112003/) · [GitHub](https://github.com/madhan-200)
