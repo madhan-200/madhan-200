@@ -1,3 +1,5 @@
+![Animated banner — Madhankumar S, AI Engineering and Automation](./assets/profile-banner.svg)
+
 # Hi, I'm Madhankumar S
 
 **AI & Automation Developer | Applied AI | AI Agents | Full-Stack Development**
